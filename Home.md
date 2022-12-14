@@ -18,4 +18,8 @@ https://github.com/flyxianable/study-AnroidEventDispatch/wiki
 
 四、Handler机制
 
+https://github.com/flyxianable/AndroidHandler/wiki
+
+五、
+
 
