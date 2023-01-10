@@ -33,8 +33,11 @@ https://github.com/flyxianable/study-flutter/wiki
 二、平台
 
 1、crash收集
+
 京东：鹰眼
+
 国内：腾讯的bugly  地址： https://bugly.qq.com/
+
 国外：Firebase Crashlytics 地址：https://firebase.google.com/products/crashlytics?hl=zh-cn
 
 2、性能监控
