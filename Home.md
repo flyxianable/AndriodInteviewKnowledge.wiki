@@ -57,6 +57,7 @@ https://github.com/flyxianable/study-flutter/wiki
 国内：ARoute
 
 6、自动化测试
+国内：云测、testin
 
 
 三、Android实例
