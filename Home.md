@@ -30,7 +30,36 @@ https://github.com/flyxianable/study_jetpack
 
 https://github.com/flyxianable/study-flutter/wiki
 
-二、Android实例
+二、平台
+
+1、crash收集
+京东：鹰眼
+国内：腾讯的bugly  地址： https://bugly.qq.com/
+国外：Firebase Crashlytics 地址：https://firebase.google.com/products/crashlytics?hl=zh-cn
+
+2、性能监控
+京东：shooter
+国内：
+国外：Firebase Performance Monitoring  地址：https://firebase.google.com/products/performance?hl=zh-cn
+
+3、app应用统计平台
+京东：阿凡达平台-用户数据
+国内：百度mtj.baidu.com；友盟
+国外：Google Analytics
+
+4、埋点：
+京东：子午线
+国内：神策
+国外：
+
+5、组件化
+京东：Aura
+国内：ARoute
+
+6、自动化测试
+
+
+三、Android实例
 
 1、网络请求架构
 
