@@ -22,11 +22,19 @@ https://github.com/flyxianable/AndroidHandler/wiki
 
 https://github.com/flyxianable/javaDesignMode/wiki
 
-6、jetpack
+6、kotlin
+
+https://developer.android.com/kotlin/learn
+
+7、jetpack compose
 
 https://github.com/flyxianable/study_jetpack
 
-7、flutter
+布局：（类似flutter的布局方式）
+
+https://developer.android.com/jetpack/compose/tutorial?hl=zh-cn
+
+8、flutter
 
 https://github.com/flyxianable/study-flutter/wiki
 
