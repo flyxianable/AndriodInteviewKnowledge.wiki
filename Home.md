@@ -6,31 +6,35 @@ Welcome to the andriodInteviewKnowledge wiki!
 
 https://shimo.im/docs/QdyGqGHXX8PyQ8pw/read
 
-### 2、生命周期
+### 2、Activity生命周期
 
 https://github.com/flyxianable/androidLifeCycle/wiki
 
-### 3、Android事件分发
+### 3、Service的生命周期
+
+### 4、Fragment的生命周期
+
+### 5、Android事件分发
 
 https://github.com/flyxianable/study-AnroidEventDispatch/wiki
 
-### 4、Android架构：MVC、MVP、MVVM
+### 6、Android架构：MVC、MVP、MVVM
 
 https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/MVC%5CMVP%5CMVVM
 
-### 4、Handler机制
+### 7、Handler机制
 
 https://github.com/flyxianable/AndroidHandler/wiki
 
-### 5、java设计模式
+### 8、java设计模式
 
 https://github.com/flyxianable/javaDesignMode/wiki
 
-### 6、kotlin
+### 9、kotlin
 
 https://developer.android.com/kotlin/learn
 
-### 7、jetpack compose
+### 10、jetpack compose
 
 https://github.com/flyxianable/study_jetpack
 
@@ -38,7 +42,7 @@ https://github.com/flyxianable/study_jetpack
 
 https://developer.android.com/jetpack/compose/tutorial?hl=zh-cn
 
-### 8、flutter
+### 11、flutter
 
 https://github.com/flyxianable/study-flutter/wiki
 
