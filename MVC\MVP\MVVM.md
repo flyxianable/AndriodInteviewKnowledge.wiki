@@ -46,6 +46,8 @@ activity和fragment不再是controller层，而是纯粹的view层。
 
 三、MVVM（ Model View ViewModel）
 
+https://www.jianshu.com/p/54f82b17c4d3
+
 Model：代表我们的数据模型，管理数据状态。
 
 View：视图，即呈现给用户的UI，并且负责与客户进行交互。比如我们的XML/Activity/Fragment。
