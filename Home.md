@@ -157,14 +157,6 @@ https://github.com/flyxianable/gsy_github_lyb_demo
 
 11、埋点 ： 神策等
 
-12、
-
-
-
-
-
-
-
-
+12、代码管理、分支管理、codeReview
 
 
