@@ -48,26 +48,32 @@ https://github.com/flyxianable/study-flutter/wiki
 
 国外：Firebase Crashlytics 地址：https://firebase.google.com/products/crashlytics?hl=zh-cn
 
-2、性能监控
+2、推送平台：
+
+京东：jdpush
+国内：个推、极光、华为push
+国外：Firebase Cloud Messaging
+
+3、性能监控
 京东：shooter
 国内：
 国外：Firebase Performance Monitoring  地址：https://firebase.google.com/products/performance?hl=zh-cn
 
-3、app应用统计平台
+4、app应用统计平台
 京东：阿凡达平台-用户数据
 国内：百度mtj.baidu.com；友盟
 国外：Google Analytics
 
-4、埋点：
+5、埋点：
 京东：子午线
 国内：神策
 国外：
 
-5、组件化
+6、组件化
 京东：Aura
 国内：ARoute
 
-6、自动化测试
+7、自动化测试
 国内：云测、testin
 
 
@@ -104,4 +110,59 @@ https://github.com/flyxianable/google-sms-retriever
 8、flutter（github客户端）
 
 https://github.com/flyxianable/gsy_github_lyb_demo
+
+四、一个app的应考虑的问题
+
+1、选择技术栈：Android原生、Flutter
+   交互复杂的页面还是建议用Android原生开发
+   Flutter可根据团队技术力量综合考虑；
+
+2、hybird混合开发：使用频率低，交互少的可以考虑使用H5开发。
+
+3、网络请求框架：RxJava + OkHttp / Retrofit
+
+4、开发模式： MVC / MVP / MVVM
+
+5、组件化方案
+
+（1）基础和公共功能放入base组件
+（2）相对独立的功能模块形成一个独立的组件
+（3）组件构建后上传到私有maven平台，形成依赖地址
+（4）组件之间使用ARoute之间进行调用
+ (5)使用壳工程对各组件进行依赖。
+
+6、本地数据存储方案：SharePreference 、 sqlLite数据库
+
+7、图片/动画加载：Glide
+
+8、推送方案
+
+国内：个推、极光、华为push
+
+国外：Firebase Cloud Messaging
+
+9、crash收集
+
+国内：腾讯的bugly 
+
+国外：Firebase Crashlytics
+
+10、用户数据统计
+
+国内：百度mtj.baidu.com；友盟
+
+国外：Google Analytics
+
+11、埋点 ： 神策等
+
+12、
+
+
+
+
+
+
+
+
+
 
