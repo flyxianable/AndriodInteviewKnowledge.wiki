@@ -2,7 +2,7 @@
 
 Model：代表我们的数据模型，管理数据状态，比如Android项目中Java Bean。
 
-View：视图，即呈现给用户的UI，比如Android项目中的layout.xml文件、Activity和Fragment。
+View：视图，即呈现给用户的UI，xml布局
 
 Controller：控制者，负责处理用户与app之间的交互，包含业务逻辑。所以Controller是Model与View的中介，比如Android项目中Activity和Fragment。
 
