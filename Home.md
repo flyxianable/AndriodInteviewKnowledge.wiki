@@ -12,6 +12,8 @@ https://github.com/flyxianable/androidLifeCycle/wiki
 
 ### 3、Service的生命周期
 
+https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/Service%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F
+
 ### 4、Fragment的生命周期
 
 ### 5、Android事件分发
@@ -38,7 +40,7 @@ https://developer.android.com/kotlin/learn
 
 https://github.com/flyxianable/study_jetpack
 
-布局：（类似flutter的布局方式）
+#### 布局：（类似flutter的布局方式）
 
 https://developer.android.com/jetpack/compose/tutorial?hl=zh-cn
 
