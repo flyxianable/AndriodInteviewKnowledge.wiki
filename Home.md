@@ -1,34 +1,36 @@
 Welcome to the andriodInteviewKnowledge wiki!
 
-一、Android知识
+## 一、Android知识
 
-1、Android知识脑图：https://shimo.im/docs/QdyGqGHXX8PyQ8pw/read
+### 1、Android知识脑图：
 
+https://shimo.im/docs/QdyGqGHXX8PyQ8pw/read
 
-2、Android的生命周期
+### 2、Android的生命周期
 
 https://github.com/flyxianable/androidLifeCycle/wiki
 
-3、Android事件分发
+### 3、Android事件分发
 
 https://github.com/flyxianable/study-AnroidEventDispatch/wiki
 
-4、开发模式：MVC、MVP、MVVM
+### 4、Android架构：MVC、MVP、MVVM
 
+https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/MVC%5CMVP%5CMVVM
 
-4、Handler机制
+### 4、Handler机制
 
 https://github.com/flyxianable/AndroidHandler/wiki
 
-5、java设计模式
+### 5、java设计模式
 
 https://github.com/flyxianable/javaDesignMode/wiki
 
-6、kotlin
+### 6、kotlin
 
 https://developer.android.com/kotlin/learn
 
-7、jetpack compose
+### 7、jetpack compose
 
 https://github.com/flyxianable/study_jetpack
 
@@ -36,13 +38,13 @@ https://github.com/flyxianable/study_jetpack
 
 https://developer.android.com/jetpack/compose/tutorial?hl=zh-cn
 
-8、flutter
+### 8、flutter
 
 https://github.com/flyxianable/study-flutter/wiki
 
-二、平台
+## 二、平台
 
-1、crash收集
+### 1、crash收集
 
 京东：鹰眼
 
@@ -50,70 +52,72 @@ https://github.com/flyxianable/study-flutter/wiki
 
 国外：Firebase Crashlytics 地址：https://firebase.google.com/products/crashlytics?hl=zh-cn
 
-2、推送平台：
+### 2、推送平台：
 
 京东：jdpush
 国内：个推、极光、华为push
 国外：Firebase Cloud Messaging
 
-3、性能监控
+### 3、性能监控
+
 京东：shooter
 国内：
 国外：Firebase Performance Monitoring  地址：https://firebase.google.com/products/performance?hl=zh-cn
 
-4、app应用统计平台
+### 4、app应用统计平台
+
 京东：阿凡达平台-用户数据
 国内：百度mtj.baidu.com；友盟
 国外：Google Analytics
 
-5、埋点：
+### 5、埋点：
 京东：子午线
 国内：神策
 国外：
 
-6、组件化
+### 6、组件化
 京东：Aura
 国内：ARoute
 
-7、自动化测试
+### 7、自动化测试
 国内：云测、testin
 
 
-三、Android实例
+## 三、Android实例
 
-1、网络请求架构
+### 1、网络请求架构
 
 https://github.com/flyxianable/AndroidNetWorkCommon
 
-2、webview封装
+### 2、webview封装
 
 https://github.com/flyxianable/androidWebview
 
-3、图片上传
+### 3、图片上传
 
 https://github.com/flyxianable/androidImageUpload
 
-4、NFC
+### 4、NFC
 
 https://github.com/flyxianable/androidNFC
 
-5、蓝牙
+### 5、蓝牙
 
 https://github.com/flyxianable/androidBluetooth
 
-6、带事件拦截并支持左右滑动的ViewPager（左右滑动页面，同时拦截上下滑动事件）
+### 6、带事件拦截并支持左右滑动的ViewPager（左右滑动页面，同时拦截上下滑动事件）
 
 https://github.com/flyxianable/lybLiveViewPager
 
-7、短信拦截（google api）
+### 7、短信拦截（google api）
 
 https://github.com/flyxianable/google-sms-retriever
 
-8、flutter（github客户端）
+### 8、flutter（github客户端）
 
 https://github.com/flyxianable/gsy_github_lyb_demo
 
-四、一个app的应考虑的问题
+## 四、开发一个app涉及的技术
 
 1、选择技术栈：Android原生、Flutter
    交互复杂的页面还是建议用Android原生开发
