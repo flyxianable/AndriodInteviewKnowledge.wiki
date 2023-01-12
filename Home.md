@@ -6,7 +6,7 @@ Welcome to the andriodInteviewKnowledge wiki!
 
 https://shimo.im/docs/QdyGqGHXX8PyQ8pw/read
 
-### 2、Android的生命周期
+### 2、生命周期
 
 https://github.com/flyxianable/androidLifeCycle/wiki
 
