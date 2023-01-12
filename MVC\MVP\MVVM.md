@@ -17,6 +17,8 @@ Activity和Fragment作为Control过于庞大
 
 ## 二、MVP（ Model View Presenter）
 
+https://www.jianshu.com/p/a8b03ba2b146
+
 Model：代表我们的数据模型，管理数据状态。
 
 View：视图，即呈现给用户的UI，并且负责与客户进行交互。比如我们的XML/Activity/Fragment。
