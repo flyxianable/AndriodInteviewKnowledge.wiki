@@ -14,3 +14,9 @@ onDetach() 当Fragment 和 Activity 取消关联时调用。
 
 
 ![image](https://user-images.githubusercontent.com/2321886/212030596-5c016037-330b-4298-a4d5-cc14a4eb725b.png)
+
+是否可见：setUserVisibleHint(boolean isVisibleToUser) ：
+启    动：onAttach -> onCreate -> onCreateView -> onActivityCreated -> onStart -> onResume  
+进入后台：onPause -> onStop
+回到前台：onStart -> onResume
+关   闭：onPause ->  onStop ->  onDestroyView ->  onDestroy -> 
