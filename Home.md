@@ -9,10 +9,12 @@ Welcome to the andriodInteviewKnowledge wiki!
 
 https://github.com/flyxianable/androidLifeCycle/wiki
 
-
 3、Android事件分发
 
 https://github.com/flyxianable/study-AnroidEventDispatch/wiki
+
+4、开发模式：MVC、MVP、MVVM
+
 
 4、Handler机制
 
