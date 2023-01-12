@@ -14,6 +14,7 @@ MVC，Model View Controller，是软件架构中最常见的一种框架。简�
 
 Activity和Fragment作为Control过于庞大
 
+
 ## 二、MVP（ Model View Presenter）
 
 Model：代表我们的数据模型，管理数据状态。
@@ -26,10 +27,32 @@ Presenter通过接口与View进行通信。接口在presenter类中定义，它�
 
 Activity/Fragment 及其他View视图组件实现此接口获得他们想要的数据并呈现数据。
 
-
 ![image](https://user-images.githubusercontent.com/2321886/212004768-000c000f-dfa7-4949-b619-890286409521.png)
 
+### 【优点】
 
+将View与Model解耦，方便进行单元测试。
+
+Presenter层可通过实现接口与View层通信从而避免Presenter层与View层耦合。
+
+activity和fragment不再是controller层，而是纯粹的view层。
+
+### 【缺点】
+
+虽然是MVC模式的演变，但Presenter依旧很‘重’，很复杂
+
+
+三、MVVM（ Model View ViewModel）
+
+Model：代表我们的数据模型，管理数据状态。
+
+View：视图，即呈现给用户的UI，并且负责与客户进行交互。比如我们的XML/Activity/Fragment。
+
+ViewModel：ViewModel与Presenter的区别，在MVVM中，View引用持有ViewModel，但ViewModel得不到任何关于View的信息。
+
+所以View与ViewModel之间存在着一对多的关系，一个View可以持有多个ViewModel。
+
+![image](https://user-images.githubusercontent.com/2321886/212009390-9c4bf71e-4941-457c-9283-1024436a1f29.png)
 
 
 
