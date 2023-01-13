@@ -29,6 +29,13 @@ Presenter通过接口与View进行通信。接口在presenter类中定义，它�
 
 Activity/Fragment 及其他View视图组件实现此接口获得他们想要的数据并呈现数据。
 
+
+1.View接受用户的请求，然后将请求传递给Presenter。
+
+2.Presenter进行业务逻辑处理，修改Model。
+
+3.Presenter通知View去更新界面显示。
+
 ![image](https://user-images.githubusercontent.com/2321886/212004768-000c000f-dfa7-4949-b619-890286409521.png)
 
 ### 【优点】
