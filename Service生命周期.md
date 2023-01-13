@@ -2,7 +2,9 @@ https://blog.csdn.net/chuhe1989/article/details/104385096
 
 一、startService()方式启动service
 
-startService() --> onCreate()--> onStartConmon()--> onDestroy()
+启动startService ： onCreate()--> onStartCommand()
+
+关闭stopService ：  onDestroy()
 
 多次在调用startService(),onCreate()方法也只会被调用一次，而onStartConmon()会被多次调用
 
@@ -10,6 +12,6 @@ startService() --> onCreate()--> onStartConmon()--> onDestroy()
 
 二、bindService()方式绑定service
 
-bindService--> onCreate()-->onBind()
+bindService :  onCreate()-->onBind()
 
-unBind()-->onDestroy() 
+unbindService: unBind()-->onDestroy() 
