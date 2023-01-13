@@ -44,7 +44,7 @@ activity和fragment不再是controller层，而是纯粹的view层。
 虽然是MVC模式的演变，但Presenter依旧很‘重’，很复杂
 
 
-三、MVVM（ Model View ViewModel）
+## 三、MVVM（ Model View ViewModel）
 
 https://www.jianshu.com/p/54f82b17c4d3
 
