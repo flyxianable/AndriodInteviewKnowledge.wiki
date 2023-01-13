@@ -54,11 +54,6 @@ https://www.jianshu.com/p/54f82b17c4d3
 
 3.Model数据更新后，把新数据传递给ViewModel
 
-作者：四月葡萄
-链接：https://www.jianshu.com/p/54f82b17c4d3
-来源：简书
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
-
 ![image](https://user-images.githubusercontent.com/2321886/212009390-9c4bf71e-4941-457c-9283-1024436a1f29.png)
 
 
