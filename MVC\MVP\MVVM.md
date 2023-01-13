@@ -48,13 +48,16 @@ activity和fragment不再是controller层，而是纯粹的view层。
 
 https://www.jianshu.com/p/54f82b17c4d3
 
-Model：代表我们的数据模型，管理数据状态。
+1.View与ViewModel进行绑定，能够实现双向的交互。ViewModel数据改变时，View会相应变动UI，反之亦然。
 
-View：视图，即呈现给用户的UI，并且负责与客户进行交互。比如我们的XML/Activity/Fragment。
+2.ViewModel进行业务逻辑处理，通知Model去更新。
 
-ViewModel：ViewModel与Presenter的区别，在MVVM中，View引用持有ViewModel，但ViewModel得不到任何关于View的信息。
+3.Model数据更新后，把新数据传递给ViewModel
 
-所以View与ViewModel之间存在着一对多的关系，一个View可以持有多个ViewModel。
+作者：四月葡萄
+链接：https://www.jianshu.com/p/54f82b17c4d3
+来源：简书
+著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
 
 ![image](https://user-images.githubusercontent.com/2321886/212009390-9c4bf71e-4941-457c-9283-1024436a1f29.png)
 
