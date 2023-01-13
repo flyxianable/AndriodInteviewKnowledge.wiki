@@ -147,7 +147,9 @@ https://github.com/flyxianable/gsy_github_lyb_demo
 
 6、本地数据存储方案：SharePreference 、 sqlLite数据库
 
-7、图片/动画加载：Glide
+7、图片/：Glide
+
+  动画加载：Glide、APGN、SVGA
 
 8、推送方案
 
