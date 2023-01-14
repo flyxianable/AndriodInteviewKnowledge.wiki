@@ -20,10 +20,9 @@ ijkplayer 是Bilibili公司开源的播放器实现，整合了FFMpeg, ExoPlayer
 
 3、支持软、硬编解码，支持倍速播放
 
-三、与Exoplayer的对比
+### 三、与Exoplayer的对比
 
 1、Exoplayer只支持硬码，支持的编码格式：H264格式，流媒体协议也比较常规（比如HTTP，HLS、SmoothStreaming）
 
 2、Exoplayergoogle开发的，只支持Android。
-
 
