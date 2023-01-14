@@ -14,7 +14,11 @@ ijkplayer 是Bilibili公司开源的播放器实现，整合了FFMpeg, ExoPlayer
 
 ## 二、优点
 
-1、基于ffmpeg开发，支持大部分流媒体格式和编码格式。流媒体：RTSP，RTMP，HLS等：编码格式：h264, mpeg4, mjpeg 
+1、基于ffmpeg开发，支持大部分流媒体格式和编码格式。
+
+流媒体：RTSP，RTMP，HLS等：编码格式：h264, mpeg4, mjpeg 
+
+需要更多格式支持可以自己下载源码在Ubuntu中编译。
 
 2、支持Android和iOS平台
 
