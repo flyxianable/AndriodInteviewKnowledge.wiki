@@ -80,11 +80,11 @@ https://github.com/flyxianable/study-flutter/wiki
 
         b、崩溃出现在三方的代码里
 
-          三方官网查看版本更新和适配记录
+          三方官网查看版本更新和适配记录，如有，则更新最新版本；如没有，留言反馈。
 
         c、崩溃出现在android系统代码里
 
-          去官方或技术论坛查找
+          去官方或技术论坛查找兼容或解决方法
           https://developer.android.com/about/versions/12/feedback?hl=zh-cn
           stackoverflow
           
@@ -270,5 +270,3 @@ https://github.com/flyxianable/gsy_github_lyb_demo
 11、埋点 ： 神策等
 
 12、代码管理、分支管理、codeReview
-
-
