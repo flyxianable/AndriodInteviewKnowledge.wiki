@@ -121,7 +121,7 @@ https://github.com/flyxianable/study-flutter/wiki
 
             https://developer.aliyun.com/article/593274
 
-       a、空指针异常 （ull 指针异常是 Google Play 上应用崩溃的最大原因）
+       a、空指针异常 （null 指针异常是 Google Play 上应用崩溃的最大原因）
 
           增加空指针检查
 
@@ -153,10 +153,23 @@ https://github.com/flyxianable/study-flutter/wiki
         
        h、权限关闭导致的崩溃
 
-          动态申请权限
+          动态申请权限 
+
+       i、ActivityNotFoundException
+
+         Intent里传递的URL不是以“http”开头的
+
+         手机没有安装第三方的app，找不到对应的activity
+
+       j、依赖版本问题
+
+        NoClassDefFoundError、NoSuchFieldError、NoSuchMethodError
+        
+        依赖包版本冲突造成自动打包成高版本，低版本api被调用报错。
+
+       解决：在开发阶段统一版本，并进行版本检查。
 
         
-
 
 ### 2、推送平台：
 
