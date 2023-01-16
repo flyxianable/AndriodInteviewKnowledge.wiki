@@ -6,7 +6,7 @@ https://blog.csdn.net/chuhe1989/article/details/104385096
 
 关闭stopService ：  onDestroy()
 
-多次在调用startService(),onCreate()方法也只会被调用一次，而onStartConmon()会被多次调用
+多次在调用startService(),onCreate()方法也只会被调用一次，而onStartCommand()会被多次调用
 
 当我们调用stopService()的时候，onDestroy()就会被调用，从而销毁服务。
 
