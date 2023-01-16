@@ -61,9 +61,21 @@ https://github.com/flyxianable/study-flutter/wiki
 ijkplayer与exoplayer播放器的对比
 https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/ijkplayer%E4%BC%98%E7%82%B9
 
-（2）消息
+####（2）流媒体协议
+    【点播协议】 回看使用HLS （m3u8），比mp4启播速度快
+    原因：m3u8下载完一个切片就可以播放，之后连续下载切片地址播放就可以了。
+         mp4格式，ftyp与moov box需同时加载完成后，并下载部分mdat box的帧数据后，才能开始播放。
 
-（3）
+     【直播协议】RTMP：Real Time Messaging Protocol。延时低 1～3s
+                    把数据信息拆分成一个个小信息块（Chunk）传输
+
+               HLS：延时比RTMP高，5～20s
+                    延时主要是服务器切片时间，客户端下载索引和切片视频的时间
+                    直播中索引是动态更新的，客户端要重复下载，
+
+
+
+（3）socket消息
 
 ## 二、平台
 
