@@ -54,6 +54,17 @@ https://developer.android.com/jetpack/compose/tutorial?hl=zh-cn
 
 https://github.com/flyxianable/study-flutter/wiki
 
+### 13、直播技术
+
+#### （1）播放器选型：
+
+ijkplayer与exoplayer播放器的对比
+https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/ijkplayer%E4%BC%98%E7%82%B9
+
+（2）消息
+
+（3）
+
 ## 二、平台
 
 ### 1、crash收集
