@@ -59,10 +59,16 @@ https://github.com/flyxianable/study-flutter/wiki
 #### （1）播放器选型：
 
 ijkplayer与exoplayer播放器的对比
+
 https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/ijkplayer%E4%BC%98%E7%82%B9
 
+ijkplayer是Android和iOS平台都支持，ExoPlayer只支持Android
+ijkplayer支持的流媒体格式更多。
+
 ####（2）流媒体协议
-    【点播协议】 回看使用HLS （m3u8），比mp4启播速度快
+
+    【点播协议】 直播回看使用HLS （m3u8），比mp4启播速度快
+
     原因：m3u8下载完一个切片就可以播放，之后连续下载切片地址播放就可以了。
          mp4格式，ftyp与moov box需同时加载完成后，并下载部分mdat box的帧数据后，才能开始播放。
 
@@ -75,7 +81,17 @@ https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/ijkplayer%E4%BC%98%
 
 
 
-（3）socket消息
+（3）WebSocket消息
+
+   https://www.jianshu.com/p/6ff879706d9c
+
+  使用WebSocket原因：http只能轮询，效率低下
+  服务器可以主动向客户端推送信息，客户端也可以主动向服务器发送信息，是真正的双向平等对话，属于[“服务器推送技术”]的一种。
+
+  WebSocketClient，接收消息：回调onMessage，发送消息：send方法
+  
+ 
+  
 
 ## 二、平台
 
