@@ -12,7 +12,7 @@ MVC，Model View Controller，是软件架构中最常见的一种框架。简�
 
 ### 【缺点】
 
-Activity和Fragment作为Control过于庞大
+Activity和Fragment即是view层又是Control层，耦合且过于庞大。
 
 
 ## 二、MVP（ Model View Presenter）
