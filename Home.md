@@ -80,7 +80,6 @@ ijkplayer支持的流媒体格式更多。
                     直播中索引是动态更新的，客户端要重复下载，
 
 
-
 （3）WebSocket消息
 
    https://www.jianshu.com/p/6ff879706d9c
@@ -88,7 +87,14 @@ ijkplayer支持的流媒体格式更多。
   使用WebSocket原因：http只能轮询，效率低下
   服务器可以主动向客户端推送信息，客户端也可以主动向服务器发送信息，是真正的双向平等对话，属于[“服务器推送技术”]的一种。
 
-  WebSocketClient，接收消息：回调onMessage，发送消息：send方法
+  原生类WebSocketClient，接收消息：回调onMessage，发送消息：send方法
+
+ 【封装类】WebSocketManager
+
+  （3.1）发送消息WebSocketManager.getInstance().sendMessage
+  （3.2）消息通过handler进行分发
+  （3.3）消息接收：WebSocketManager的onPacketReceived回调方法
+  
 
 （4）主播端和观看端的消息协议：用于解析公告、主播直播间状态变化等；
 
@@ -97,6 +103,8 @@ ijkplayer支持的流媒体格式更多。
 （6）直播间状态：直播和回放
 
  (5)直播功能：直播列表（预报、直播中、回看）；直播间（直播流展示、主播信息、直播间信息、弹幕、点赞及点赞动画，关注、举报）；购物车列表、优惠券列表
+
+
   
   
 
