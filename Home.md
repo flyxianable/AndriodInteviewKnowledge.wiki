@@ -132,8 +132,12 @@ https://github.com/flyxianable/gsy_github_lyb_demo
 
 ## 四、开发一个app涉及的技术
 
-1、选择技术栈：Android原生、Flutter
+1、选择技术栈：
+
+   Android原生、Flutter
+
    交互复杂的页面还是建议用Android原生开发
+
    Flutter可根据团队技术力量综合考虑；
 
 2、hybird混合开发：使用频率低，交互少的可以考虑使用H5开发。
@@ -145,9 +149,13 @@ https://github.com/flyxianable/gsy_github_lyb_demo
 5、组件化方案
 
 （1）基础和公共功能放入base组件
+
 （2）相对独立的功能模块形成一个独立的组件
+
 （3）组件构建后上传到私有maven平台，形成依赖地址
+
 （4）组件之间使用ARoute之间进行调用
+
  (5)使用壳工程对各组件进行依赖。
 
 6、本地数据存储方案：SharePreference 、 sqlLite数据库
