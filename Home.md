@@ -56,6 +56,8 @@ https://github.com/flyxianable/study-flutter/wiki
 
 ### 13、直播技术
 
+https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/%E7%9B%B4%E6%92%AD%E6%8A%80%E6%9C%AF
+
 #### （1）播放器选型：
 
 ijkplayer与exoplayer播放器的对比
