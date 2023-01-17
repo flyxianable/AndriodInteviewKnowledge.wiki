@@ -56,59 +56,7 @@ https://github.com/flyxianable/study-flutter/wiki
 
 ### 13、直播技术
 
-https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/%E7%9B%B4%E6%92%AD%E6%8A%80%E6%9C%AF
-
-#### （1）播放器选型：
-
-ijkplayer与exoplayer播放器的对比
-
-https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/ijkplayer%E4%BC%98%E7%82%B9
-
-ijkplayer是Android和iOS平台都支持，ExoPlayer只支持Android
-
-ijkplayer支持的流媒体格式更多。
-
-####（2）流媒体协议
-
-    【点播协议】 直播回看使用HLS （m3u8），比mp4启播速度快
-
-    原因：m3u8下载完一个切片就可以播放，之后连续下载切片地址播放就可以了。
-         mp4格式，ftyp与moov box需同时加载完成后，并下载部分mdat box的帧数据后，才能开始播放。
-
-     【直播协议】RTMP：Real Time Messaging Protocol。延时低 1～3s
-                    把数据信息拆分成一个个小信息块（Chunk）传输
-
-               HLS：延时比RTMP高，5～20s
-                    延时主要是服务器切片时间，客户端下载索引和切片视频的时间
-                    直播中索引是动态更新的，客户端要重复下载，
-
-
-（3）WebSocket消息
-
-   https://www.jianshu.com/p/6ff879706d9c
-
-  使用WebSocket原因：http只能轮询，效率低下
-  服务器可以主动向客户端推送信息，客户端也可以主动向服务器发送信息，是真正的双向平等对话，属于[“服务器推送技术”]的一种。
-
-  原生类WebSocketClient，接收消息：回调onMessage，发送消息：send方法
-
- 【封装类】WebSocketManager
-
-  （3.1）发送消息WebSocketManager.getInstance().sendMessage
-  （3.2）消息通过handler进行分发
-  （3.3）消息接收：WebSocketManager的onPacketReceived回调方法
-  
-
-（4）主播端和观看端的消息协议：用于解析公告、主播直播间状态变化等；
-
-（5）用户状态：游客、登录用户
-
-（6）直播间状态：直播和回放
-
- (5)直播功能：直播列表（预报、直播中、回看）；直播间（直播流展示、主播信息、直播间信息、弹幕、点赞及点赞动画，关注、举报）；购物车列表、优惠券列表
-
-
-  
+https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/%E7%9B%B4%E6%92%AD%E6%8A%80%E6%9C%AF 
 
 ## 二、平台
 
