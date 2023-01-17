@@ -63,6 +63,7 @@ ijkplayer与exoplayer播放器的对比
 https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/ijkplayer%E4%BC%98%E7%82%B9
 
 ijkplayer是Android和iOS平台都支持，ExoPlayer只支持Android
+
 ijkplayer支持的流媒体格式更多。
 
 ####（2）流媒体协议
@@ -105,7 +106,6 @@ ijkplayer支持的流媒体格式更多。
  (5)直播功能：直播列表（预报、直播中、回看）；直播间（直播流展示、主播信息、直播间信息、弹幕、点赞及点赞动画，关注、举报）；购物车列表、优惠券列表
 
 
-  
   
 
 ## 二、平台
