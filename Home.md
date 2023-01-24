@@ -35,7 +35,8 @@ https://github.com/flyxianable/AndroidHandler/wiki
 https://github.com/flyxianable/androidWebview/wiki/webview%E5%AE%89%E5%85%A8%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86
 
 ### 9、组件化
-ss
+
+https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/%E7%BB%84%E4%BB%B6%E5%8C%96%E6%A8%A1%E5%9D%97%E8%B5%84%E6%BA%90id%E9%97%AE%E9%A2%98
 
 ### 10、java设计模式
 
