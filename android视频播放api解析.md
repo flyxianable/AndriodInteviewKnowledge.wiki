@@ -8,6 +8,7 @@ public class VideoView extends SurfaceView
         implements MediaPlayerControl{
 
     private SurfaceHolder mSurfaceHolder = null;
+
     private MediaPlayer mMediaPlayer = null;
 
    public VideoView(Context context, AttributeSet attrs, int defStyleAttr, int defStyleRes) {
