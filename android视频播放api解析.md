@@ -223,5 +223,9 @@ videoView.setVideoURI(Uri.parse("https://vfx.mtime.cn/Video/2019/02/04/mp4/19020
         Surface surface = holder.getSurface();
         mediaPlayer.setSurface(surface);
         mediaPlayer.prepareAsync();
+        //或
+        mediaPlayer.setDisplay(holder);
+        mediaPlayer.prepareAsync();
+        
     }
 
