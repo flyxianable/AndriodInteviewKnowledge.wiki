@@ -104,7 +104,7 @@ videoView.setVideoURI(Uri.parse("https://vfx.mtime.cn/Video/2019/02/04/mp4/19020
     
 ### （1）SurfaceView介绍
     
-    【SurfaceView】
+#### 【SurfaceView】
 
      视频的编码格式后，再通过编码格式进行解码，最后得到一帧一帧的图像，并把这些图像快速的显示在界面上，即为播放一段视频。
 
@@ -116,7 +116,15 @@ videoView.setVideoURI(Uri.parse("https://vfx.mtime.cn/Video/2019/02/04/mp4/19020
 
      它可以通过SurfaceHolder.getHolder()方法获得。
 
-     【SurfaceView双缓冲】
+#### 【SurfaceView与View的区别】
+
+      （1）View在主线程中对页面进行刷新，而SurfaceView则开启一个子线程来对页面进行刷新
+
+      （2）SurfaceView它拥有独立的特殊的绘制表面，即 它不与其宿主窗口共享一个绘制表面
+
+      （3）View在绘图时没有实现双缓冲机制，SurfaceView在底层机制中就实现了双缓冲机制。
+
+#### 【SurfaceView双缓冲】
 
       SurfaceView和大部分视频应用一样，把视频流解析成一帧帧的图像进行显示。
      但是如果把这个解析的过程放到一个线程中完成，可能在上一帧图像已经显示过后，下一帧图像还没有来得及解析，这样会导致画面的不流畅或者声音和视频不同步的问题。
