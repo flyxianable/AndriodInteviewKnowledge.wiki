@@ -94,7 +94,7 @@ https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/crash%E6%94%B6%E9%9
 
 ### 6、组件化
 京东：Aura
-国内：ARoute
+国内：ARouter
 
 ### 7、自动化测试
 国内：云测、testin
