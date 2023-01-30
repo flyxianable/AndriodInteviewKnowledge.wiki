@@ -58,11 +58,17 @@ https://developer.android.com/jetpack/compose/tutorial?hl=zh-cn
 
 https://github.com/flyxianable/study-flutter/wiki
 
-### 13、直播技术
+二、项目技术或架构
+
+1、Netty+Tcp网络架构
+
+https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/Netty-Tcp%E6%A1%86%E6%9E%B6%E4%BB%8B%E7%BB%8D
+
+### 2、直播技术
 
 https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/%E7%9B%B4%E6%92%AD%E6%8A%80%E6%9C%AF 
 
-## 二、平台
+## 三、项目使用的平台
 
 ### 1、crash收集
 
@@ -100,7 +106,7 @@ https://github.com/flyxianable/AndriodInteviewKnowledge/wiki/crash%E6%94%B6%E9%9
 国内：云测、testin
 
 
-## 三、Android实例
+## 四、项目封装的Android组件
 
 ### 1、网络请求架构
 
@@ -134,7 +140,7 @@ https://github.com/flyxianable/google-sms-retriever
 
 https://github.com/flyxianable/gsy_github_lyb_demo
 
-## 四、开发一个app涉及的技术
+## 五、开发一个app涉及的技术汇总
 
 1、选择技术栈：
 
