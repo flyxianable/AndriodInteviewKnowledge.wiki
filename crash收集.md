@@ -8,7 +8,7 @@
 
 ####（2）崩溃率指标：
 
-toC的app端：万分之5以下
+toC的app端：千分之1以下
 
 ####（3）崩溃的解决
 
@@ -27,6 +27,7 @@ toC的app端：万分之5以下
       去官方或技术论坛查找兼容或解决方法
       https://developer.android.com/about/versions/12/feedback?hl=zh-cn
       stackoverflow
+
 [3.2] 找共性，看是否是适配问题
 
   Android版本、机型、品牌、cpu架构（so包报错）等 
@@ -42,13 +43,15 @@ toC的app端：万分之5以下
    x86: 平板、模拟器用得比较多。
 
    x86_64: 64位的平板。
+
 [3.3] 崩溃时的环境分析
 
    [3.3.1] 手机崩溃时的内存情况
 
    [3.3.2] 运行栈情况 
 
-          从哪个页面挑战到哪个页面等
+   [3.3.3] 从哪个页面挑战到哪个页面等
+
 [3.4] 常见Android崩溃问题
 
    参考：https://developer.android.com/games/optimize/crash?hl=zh-cn
